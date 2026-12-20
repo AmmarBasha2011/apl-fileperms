@@ -1,0 +1,20 @@
+{
+  "name": "fileperms",
+  "package": "fileperms",
+  "version": "1.0.0",
+  "title": "مكتبة fileperms للغة APL",
+  "description": "مكتبة fileperms للغة APL. كلمات عربية للغة APL تلف حزمة fileperms.",
+  "entry": "fileperms_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fileperms"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fileperms"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fileperms"
+}
